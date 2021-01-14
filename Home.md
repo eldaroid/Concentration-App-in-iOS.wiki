@@ -8,7 +8,7 @@ Concentration game development stage by stage:
    * 2.2. Creating Label
   
    2.3. Outlet Collection
-### [3. Dynamic Counter and the ability to flip the map when pressed]    
+### [3. Dynamic Counter and the ability to flip the map when pressed](https://github.com/eldaroid/Concentration-App-in-iOS/wiki/Dynamic-Counter-and-the-ability-to-flip-the-map-when-pressed)    
 ### [4. Game model design]
    4.1. Creating files for model
    
