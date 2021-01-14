@@ -2,7 +2,7 @@
 
 Concentration game development stage by stage:
 
-         [1. Project creation and configuration](https://github.com/eldaroid/Concentration-App-in-iOS/wiki/1.-Project-creation-and-configuration)
+ [1. Project creation and configuration](https://github.com/eldaroid/Concentration-App-in-iOS/wiki/1.-Project-creation-and-configuration)
          [2. Creating UIButtons and Label]
             2.1. Creating UIButtons
             2.2. Creating Label
