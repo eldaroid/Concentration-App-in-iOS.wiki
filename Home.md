@@ -16,4 +16,5 @@ Concentration game development stage by stage:
 * 5.1 Reproduction of lectures 1-2-3
 * 5.2 Adding new cards
 * 5.3 NewGame button
+* 5.4 Shuffle cards
 * 5.10 time of click
