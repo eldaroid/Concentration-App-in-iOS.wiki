@@ -14,4 +14,5 @@ Concentration game development stage by stage:
    * 4.4. Disappearance of cards
 ### [5. Homework](https://github.com/eldaroid/Concentration-App-in-iOS/wiki/5.--Homework)
 * 5.1 Reproduction of lectures 1-2-3
+* 5.2 Adding new cards
 * 5.10 time of click
