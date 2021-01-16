@@ -19,4 +19,5 @@ Concentration game development stage by stage:
 * 5.4 Shuffle cards
 * 5.5 add Themes
 * 5.6 Score label
+* 5.7 flipCount in model (MVC)
 * 5.10 time of click
