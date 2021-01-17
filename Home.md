@@ -23,3 +23,4 @@ Concentration game development stage by stage:
 * 5.8 add Title of theme
 * 5.9 change background color
 * 5.10 time of click
+### [6. Hashable]()
