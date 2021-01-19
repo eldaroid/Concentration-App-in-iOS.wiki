@@ -24,3 +24,6 @@ Concentration game development stage by stage:
 * 5.9 change background color
 * 5.10 time of click
 ### [6. Make our code simpler](https://github.com/eldaroid/Concentration-App-in-iOS/wiki/6.-Hashable-dictionary)
+* 6.1 Hashable dictionary
+* 6.2 IndexOfOneAndOnlyFacedUpCard
+
