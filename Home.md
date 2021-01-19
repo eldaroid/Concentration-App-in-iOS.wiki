@@ -23,4 +23,4 @@ Concentration game development stage by stage:
 * 5.8 add Title of theme
 * 5.9 change background color
 * 5.10 time of click
-### [6. Hashable dictionary](https://github.com/eldaroid/Concentration-App-in-iOS/wiki/6.-Hashable-dictionary)
+### [6. Make our code simpler](https://github.com/eldaroid/Concentration-App-in-iOS/wiki/6.-Hashable-dictionary)
